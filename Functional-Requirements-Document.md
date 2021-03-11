@@ -12,3 +12,5 @@
 | 10 | Users should be able to register for an account | High | None |
 | 11 | Users should be able to log into an account | High | None |
 | 12 | Users should be able to log out of an account | High | None |
+| 13 | Minor users should be prevented from viewing certain content | Med | Not Critical to operation |
+| 14| Users should be able to verify age | Med | Not critical to operation |
