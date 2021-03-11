@@ -1,4 +1,5 @@
 | ID | Requirement | Priority | Comments |
+| --- | --- | --- | --- |
 | 1 | Users should be able to post content | High | None |
 | 2 | Users should be able to post text | High | None |
 | 3 | Users should be able to post pictures | High | None |
