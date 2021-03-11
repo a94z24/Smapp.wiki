@@ -1,5 +1,5 @@
 Welcome to the Smapp wiki!
 
-[Functional Requirements Document]()
+[Functional Requirements](https://github.com/a94z24/Smapp/wiki/Functional-Requirements-Document)
 
-[Non-functional Requirements Document]()
+[Use-Case Diagram]()
